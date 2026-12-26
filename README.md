@@ -3,7 +3,7 @@ This is a fork of [Simple64's Flathub release](https://github.com/flathub/io.git
 
 # How to Install
 1. Download a release of this github, whether thats Solo, Tpak, or VRU.
-2. Open the Terminal in the folder of the download.
+2. Open the Terminal in the exacted folder of the download.
 3. Run this command to install it
 * flatpak run org.flatpak.Builder --user --install --force-clean build-dir io.github.simple64.simple64.yaml
 
