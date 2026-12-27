@@ -5,19 +5,19 @@ This is a backup of Simple64 by loganmc10, so that it may still be used as the o
 For GBC Transfer Pak attachments both Sav / Srm are supported even if Srm is unlisted. Thank you loganmc10 for adding this before switching to Gopher!
 
 # Linux Install
-1. To install Simple64 on Linux you need the flatpak, head to releases and download it. On Bazzite double clicking the flatpak will open it in the Baazar to be installed.
+1. To install Simple64 on Linux you need the **simple64.flatpak** file, head to releases and download it. On Bazzite double clicking the flatpak will open it in the Baazar to be installed.
 
 2. Once installed open up another flatpak called "[Flatseal](https://flathub.org/en/apps/com.github.tchx84.Flatseal)" and toggle off "Network" access for Simple64 to prevent the program uninstalling itself. This happens because [Gopher64](https://github.com/gopher64/gopher64) is it's offical replacement.
 
-3. If you want to play VRU for games like "Hey You Pikachu", you also need to download a copy of included "io.github.simple64.simple64.zip" zip to place in the var directory. This will install the Voice recognition Unit pre-configured.
+3. If you want to play VRU for games like "Hey You Pikachu", you also need to download a copy of included "**io.github.simple64.simple64.zip**" zip to place in the var directory. This will install the Voice recognition Unit pre-configured.
 
 Directory<br>
 /home/USERNAMEHERE/.var/app/io.github.simple64.simple64
 
 # Windows Install
-1. To install Simple64 on Windows you need the "simple64-win64-b49e10e.zip", head to releases and download it. Select "simple64-gui.exe" to run it.
+1. To install Simple64 on Windows you need the "**simple64-win64-b49e10e.zip**", head to releases and download it. Select "simple64-gui.exe" to run it.
 
-2. If you want to play VRU for games like "Hey You Pikachu", you also need to download a copy of included "vosk-model-small-en-us-0.15" folder to place in the root of the correct windows directory. This will install the Voice recognition Unit pre-configured.
+2. If you want to play VRU for games like "Hey You Pikachu", you also need to download a copy of included "**vosk-model-small-en-us-0.15**" folder to place in the root of the correct windows directory. This will install the Voice recognition Unit pre-configured.
 
 Directory<br>
 C:\Users\USERNAMEHERE\AppData\Roaming\Mupen64Plus\
