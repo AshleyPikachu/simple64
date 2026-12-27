@@ -1,5 +1,5 @@
 # Welcome to the Backup
-This is a backup of Simple64　by loganmc10, so that it may still be used as the original github has been removed. There are no modifications to the software and it's version "b49e10e". Do NOT ask loganmc10 for help as this is 100% unsupported.
+This is a backup of Simple64 by loganmc10, so that it may still be used as the original github has been removed. There are no modifications to the software and it's version "b49e10e". Do NOT ask loganmc10 for help as this is 100% unsupported.
 
 **Hidden Features**
 For GBC attachments both the save file type .Sav and .Srm works even if .Srm is not listed as a supported file. Thank you loganmc10 for adding this before switching to Gopher!
