@@ -1,5 +1,8 @@
 # Welcome to the Backup
-This is a backup of Simple64, so that it may still be used as the original github has been removed. There are no modifications to the software and it is version "b49e10e".
+This is a backup of Simple64　by loganmc10, so that it may still be used as the original github has been removed. There are no modifications to the software and it's version "b49e10e". Do NOT ask loganmc10 for help as this is 100% unsupported.
+
+**Hidden Features**
+For GBC attachments both the save file type .Sav and .Srm works even if .Srm is not listed as a supported file. Thank you loganmc10 for adding this before switching to Gopher!
 
 # Linux Install
 1. To install Simple64 on Linux you need the flatpak, head to releases and download it. On Bazzite double clicking the flatpak will open it in the Baazar to be installed.
