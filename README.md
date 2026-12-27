@@ -1,31 +1,22 @@
-# Why This Flatpak Fork Exists
-This is a fork of [Simple64's Flathub release](https://github.com/flathub/io.github.simple64.simple64), and it was made for installing multiple copies of [Simple64](https://github.com/simple64) flatpak at once without them auto updating to Gopher64. That way both emulators can be used, along with config settings per emulator. This is quick and dirty workaround with no support whatsoever, it was made with help from people in the linux community and the guidance of Gemini Ai.
+# Welcome to the Backup
+This is a backup of Simple64, so that it may still be used as the original github has been removed. There are no modifications to the software and it is version "b49e10e".
 
-# How to Install
-1. Download a release of this github, whether thats Solo, Tpak, or VRU.
-2. Open the Terminal in the exacted folder of the download.
-3. Run this command to install it
-* flatpak run org.flatpak.Builder --user --install --force-clean build-dir io.github.simple64.simple64.yaml
+# Linux Install
+1. To install Simple64 on Linux you need the flatpak, head to releases and download it. On Bazzite double clicking the flatpak will open it in the Baazar to be installed.
 
-# How to Run It
-1. Once installed properly use the terminal and the matching command run it.
-* flatpak run io.github.simple64.simple64.solo
-* flatpak run io.github.simple64.simple64.tpak
-* flatpak run io.github.simple64.simple64.vru
+2. Once installed open up another flatpak called "[Flatseal](https://flathub.org/en/apps/com.github.tchx84.Flatseal)" and toggle off "Network" access for Simple64 to prevent the program uninstalling itself. This happens because [Gopher64](https://github.com/gopher64/gopher64) is it's offical replacement.
 
-# How to Build it
-1. Use this command for building it if you need to make any modifications.
-  * flatpak run org.flatpak.Builder --user --install-deps-from=flathub --force-clean build-dir io.github.simple64.simple64.yaml
+3. If you want to play VRU for games like "Hey You Pikachu", you also need to download a copy of this pre-configured var folder in releases and place it in the correct directory. This is to future proof the VRU external download as it could break.
 
-# Other Notes
-1. This was built with flatpak builder flatpak.
-2. I recommend using a program like [cartridges](https://github.com/kra-mo/cartridges) to organize your games.
-3. The program will still be called Simple64, use a menu editor to one of their names.
+Directory<br>
+/home/USERNAMEHERE/.var/app/io.github.simple64.simple64
 
-Menu Editors
-* Menu Editor (KDE Plasma)
-* Pins: https://flathub.org/en/apps/io.github.fabrialberio.pinapp
-* AppEditor: https://flathub.org/en/apps/com.github.donadigo.appeditor
-* MenuLibre: https://github.com/bluesabre/menulibre
-* Alacarte (Linux Mint): https://community.linuxmint.com/software/view/alacarte
-* Meow: https://pnmougel.github.io/meow/
+# Windows Install
+WIP
+
+# Archival Links
+The Original Github Archived:
+https://web.archive.org/web/20260302084112/https://github.com/simple64/simple64
+
+The Original flatpak Github:
+https://github.com/flathub/io.github.simple64.simple64
