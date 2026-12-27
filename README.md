@@ -17,7 +17,7 @@ Directory<br>
 # Windows Install
 1. To install Simple64 on Windows you need the "simple64-win64-b49e10e.zip", head to releases and download it. Select "simple64-gui.exe" to run it.
 
-2. If you want to play VRU for games like "Hey You Pikachu", you also need to download a copy of included "vosk-model-small-en-us-0.15" folder to place in the correct windows directory. This will install the Voice recognition Unit pre-configured.
+2. If you want to play VRU for games like "Hey You Pikachu", you also need to download a copy of included "vosk-model-small-en-us-0.15" folder to place in the root of the correct windows directory. This will install the Voice recognition Unit pre-configured.
 
 Directory<br>
 C:\Users\USERNAMEHERE\AppData\Roaming\Mupen64Plus\
