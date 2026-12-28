@@ -2,7 +2,7 @@
 This is a backup of Simple64 by loganmc10, so that it may still be used as the original github has been removed. There are no modifications to the software and it's version "b49e10e". Do NOT ask loganmc10 for help as this is 100% unsupported.
 
 **Hidden Features**<br>
-For GBC Transfer Pak attachments both Sav / Srm are supported even if Srm is unlisted. Thank you loganmc10 for adding this before switching to Gopher!
+For GBC Transfer Pak attachments supports both Sav / Srm even if Srm is unlisted. Thank you loganmc10 for adding this before switching to Gopher!
 
 # Linux Install
 1. To install Simple64 on Linux you need the **simple64.flatpak** file, head to releases and download it. On Bazzite double clicking the flatpak will open it in the Baazar to be installed.
