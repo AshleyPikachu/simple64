@@ -1,5 +1,5 @@
 # Welcome to the Backup
-This is a backup of Simple64 by loganmc10, so that it may still be used as the original github has been removed. There are no modifications to the software and it's version "b49e10e". Do NOT ask loganmc10 for help as this is 100% unsupported.
+This is a backup of Simple64 by loganmc10, so that it may still be used as the original github has been removedz. There are no modifications to the software and it's version "b49e10e". Do NOT ask loganmc10 for help as this is 100% unsupported.
 
 **Hidden Features**<br>
 For GBC Transfer Pak attachments supports both Sav / Srm even if Srm is unlisted. Thank you loganmc10 for adding this before switching to Gopher!
@@ -28,3 +28,11 @@ https://web.archive.org/web/20260302084112/https://github.com/simple64/simple64
 
 The Original flatpak Github:
 https://github.com/flathub/io.github.simple64.simple64
+
+# Use Cases for this emulator
+This emulator has been replaced by [Gopher64](https://github.com/gopher64/gopher64) in most cases however here are a few scenarios where its a better pick.
+
+1. It works better on some hardware with surprisingly similar results.
+2. You won't be playing Game Boy Tower on it, but like Gopher it supports Transfer Pak otherwise.
+3. It handles Hey You Pikachu better as it plays like normal with a live microphone instead of a dialog selection boxes.
+4. You can make it a dedicated VRU box and use Gopher for other games as you are not suppose to leave it on for other games.
