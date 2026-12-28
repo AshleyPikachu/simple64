@@ -34,4 +34,4 @@ This emulator has been replaced by [Gopher64](https://github.com/gopher64/gopher
 
 1. It works better on some hardware with surprisingly similar results.
 2. You won't be playing Game Boy Tower on it, but like Gopher it supports Transfer Pak otherwise.
-3. It handles "Hey You Pikachu" better as it fully supports the VRU, Gopher uses dialog selection boxes.
+3. Its great for "Hey You Pikachu" as it fully supports the VRU.
