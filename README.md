@@ -6,7 +6,7 @@ This emulator has been replaced by [Gopher64](https://github.com/gopher64/gopher
 1. It works better on some hardware with surprisingly similar results.
 2. You won't be playing Game Boy Tower on it, but like Gopher it supports Transfer Pak otherwise.
 3. Its great for "Hey You Pikachu" as it fully supports the VRU.
-4. It fully supports the sav / srm save file type for transfer pak even if srm is unlisted just like Gopher.
+4. Like Gopher it fully supports the sav / srm save file type for transfer pak even if srm is unlisted.
 
 # Linux Install
 1. To install Simple64 on Linux you need the full **simple64.flatpak** file, head to releases and download it. On Bazzite double clicking the flatpak will open it in the Baazar to be installed.
