@@ -1,7 +1,7 @@
 # Welcome to the Backup
 This is a backup of Simple64 by loganmc10, so that it may still be used as the original github has been removed. There are no modifications to the software and it's version "b49e10e" from January 12th 2024. Do NOT ask loganmc10 for help as this is 100% unsupported.
 
-This emulator has been replaced by [Gopher64](https://github.com/gopher64/gopher64) in most cases, however here are a few scenarios where Simlpe is a better pick.
+This emulator has been replaced by [Gopher64](https://github.com/gopher64/gopher64) in most cases as Logan started Simple64 to patch / improve mupen64plus. Eventually Logan decided they would prefer to start from scratch with Gopher64. However there are a few scenarios where Simple64 is a better pick.
 
 1. It works better on some hardware with surprisingly similar results.
 2. You won't be playing Game Boy Tower on it, but like Gopher it supports Transfer Pak otherwise.
@@ -41,3 +41,7 @@ The full simple64.flatpak was generated from "io.github.simple64.simple64.flatpa
 
 Terminal
 <br>flatpak build-bundle /var/lib/flatpak/repo simple64.flatpak io.github.simple64.simple64 stable
+
+# Why Loganmc10 works on Gopher Now
+
+
